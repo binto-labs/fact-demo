@@ -23,5 +23,4 @@ yarn-error.log*
 .netlify/
 qa/reports/
 qa/dashboards/
-memory/
 lib/fact/  # If using submodule approach
