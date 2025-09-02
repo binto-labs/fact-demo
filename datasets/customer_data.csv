@@ -1,0 +1,26 @@
+Customer ID,First Name,Last Name,Email,Phone,Registration Date,Age,Gender,Location,City,State,Country,Subscription Type,Last Login,Total Orders,Total Spent,Average Order Value,Preferred Category,Customer Status,Loyalty Points,Marketing Consent,Social Media,Device Type,Browser,Last Purchase Date,Lifetime Value
+CUST-001,John,Smith,john.smith@email.com,555-0101,2023-01-15,34,M,Urban,New York,NY,USA,Premium,2024-08-25,47,2847.92,60.59,Electronics,Active,2847,true,Facebook,Mobile,Chrome,2024-08-20,4200.50
+CUST-002,Sarah,Johnson,sarah.j@email.com,555-0102,2023-02-20,28,F,Suburban,Los Angeles,CA,USA,Basic,2024-08-24,23,1234.56,53.68,Fashion,Active,1234,true,Instagram,Desktop,Firefox,2024-08-18,1800.75
+CUST-003,Michael,Brown,m.brown@email.com,555-0103,2023-03-10,42,M,Rural,Chicago,IL,USA,Premium,2024-08-23,38,3456.78,90.99,Home & Garden,Active,3456,false,LinkedIn,Mobile,Safari,2024-08-22,5200.25
+CUST-004,Emily,Davis,emily.davis@email.com,555-0104,2023-04-05,31,F,Urban,Houston,TX,USA,Basic,2024-08-22,19,987.65,51.98,Books,Active,987,true,Twitter,Tablet,Edge,2024-08-15,1500.80
+CUST-005,David,Wilson,d.wilson@email.com,555-0105,2023-05-12,29,M,Suburban,Phoenix,AZ,USA,Premium,2024-08-21,52,4567.89,87.84,Sports,Active,4567,true,Facebook,Mobile,Chrome,2024-08-21,6800.90
+CUST-006,Jessica,Miller,jess.miller@email.com,555-0106,2023-06-18,26,F,Urban,Philadelphia,PA,USA,Basic,2024-08-20,15,678.90,45.26,Beauty,Active,678,false,Instagram,Desktop,Chrome,2024-08-10,1200.45
+CUST-007,Robert,Garcia,rob.garcia@email.com,555-0107,2023-07-22,45,M,Rural,San Antonio,TX,USA,Premium,2024-08-19,33,2345.67,71.08,Automotive,Active,2345,true,LinkedIn,Mobile,Safari,2024-08-19,3500.60
+CUST-008,Ashley,Rodriguez,ashley.r@email.com,555-0108,2023-08-30,25,F,Suburban,San Diego,CA,USA,Basic,2024-08-18,12,456.78,38.07,Fashion,Active,456,true,Instagram,Mobile,Chrome,2024-08-05,850.30
+CUST-009,Christopher,Martinez,chris.m@email.com,555-0109,2023-09-14,38,M,Urban,Dallas,TX,USA,Premium,2024-08-17,41,3678.90,89.73,Technology,Active,3678,false,Twitter,Desktop,Firefox,2024-08-17,5400.75
+CUST-010,Amanda,Anderson,amanda.a@email.com,555-0110,2023-10-25,33,F,Suburban,San Jose,CA,USA,Basic,2024-08-16,21,1567.89,74.66,Home & Garden,Active,1567,true,Facebook,Tablet,Safari,2024-08-12,2300.50
+CUST-011,Matthew,Taylor,matt.taylor@email.com,555-0111,2023-11-08,40,M,Rural,Austin,TX,USA,Premium,2024-08-15,29,2890.12,99.66,Sports,Active,2890,true,LinkedIn,Mobile,Chrome,2024-08-14,4200.80
+CUST-012,Nicole,Thomas,nicole.t@email.com,555-0112,2023-12-03,27,F,Urban,Jacksonville,FL,USA,Basic,2024-08-14,18,890.45,49.47,Beauty,Active,890,false,Instagram,Mobile,Safari,2024-08-08,1350.25
+CUST-013,Joshua,Jackson,josh.jackson@email.com,555-0113,2024-01-17,36,M,Suburban,Fort Worth,TX,USA,Premium,2024-08-13,35,4123.56,117.82,Electronics,Active,4123,true,Facebook,Desktop,Chrome,2024-08-13,6200.40
+CUST-014,Samantha,White,sam.white@email.com,555-0114,2024-02-28,30,F,Urban,Columbus,OH,USA,Basic,2024-08-12,16,734.56,45.91,Books,Active,734,true,Twitter,Mobile,Firefox,2024-08-07,1100.70
+CUST-015,Andrew,Harris,andrew.h@email.com,555-0115,2024-03-20,44,M,Rural,Charlotte,NC,USA,Premium,2024-08-11,28,3245.67,115.91,Automotive,Active,3245,false,LinkedIn,Tablet,Edge,2024-08-11,4800.90
+CUST-016,Lauren,Martin,lauren.m@email.com,555-0116,2024-04-14,24,F,Suburban,San Francisco,CA,USA,Basic,2024-08-10,13,567.89,43.68,Fashion,Active,567,true,Instagram,Mobile,Chrome,2024-08-03,900.45
+CUST-017,Kevin,Thompson,kevin.t@email.com,555-0117,2024-05-09,41,M,Urban,Indianapolis,IN,USA,Premium,2024-08-09,32,3567.89,111.50,Technology,Active,3567,true,Facebook,Desktop,Safari,2024-08-09,5300.25
+CUST-018,Stephanie,Lee,steph.lee@email.com,555-0118,2024-06-25,32,F,Rural,Seattle,WA,USA,Basic,2024-08-08,20,1123.45,56.17,Home & Garden,Active,1123,false,Instagram,Mobile,Chrome,2024-08-01,1700.60
+CUST-019,Brian,Moore,brian.moore@email.com,555-0119,2024-07-12,37,M,Suburban,Denver,CO,USA,Premium,2024-08-07,26,2789.12,107.27,Sports,Active,2789,true,LinkedIn,Tablet,Firefox,2024-08-06,4100.80
+CUST-020,Rachel,Clark,rachel.c@email.com,555-0120,2024-08-01,29,F,Urban,Washington,DC,USA,Basic,2024-08-06,8,456.78,57.10,Beauty,Active,456,true,Twitter,Mobile,Safari,2024-07-30,680.50
+CUST-021,Daniel,Lewis,dan.lewis@email.com,555-0121,2022-11-15,46,M,Rural,Boston,MA,USA,Premium,2024-08-05,67,8934.56,133.35,Electronics,Inactive,8934,false,LinkedIn,Desktop,Chrome,2024-06-20,12500.75
+CUST-022,Michelle,Walker,michelle.w@email.com,555-0122,2022-12-20,35,F,Urban,El Paso,TX,USA,Basic,2024-08-04,45,3456.78,76.82,Fashion,Active,3456,true,Instagram,Mobile,Firefox,2024-08-04,5200.90
+CUST-023,Ryan,Hall,ryan.hall@email.com,555-0123,2023-01-08,39,M,Suburban,Detroit,MI,USA,Premium,2024-08-03,39,4567.89,117.13,Automotive,Active,4567,true,Facebook,Tablet,Chrome,2024-08-02,6800.45
+CUST-024,Kimberly,Allen,kim.allen@email.com,555-0124,2023-02-14,28,F,Rural,Nashville,TN,USA,Basic,2024-08-02,22,1234.56,56.12,Home & Garden,Active,1234,false,Instagram,Mobile,Safari,2024-07-28,1900.25
+CUST-025,Jason,Young,jason.y@email.com,555-0125,2023-03-22,43,M,Urban,Memphis,TN,USA,Premium,2024-08-01,31,3890.12,125.49,Technology,Active,3890,true,Twitter,Desktop,Edge,2024-08-01,5700.80

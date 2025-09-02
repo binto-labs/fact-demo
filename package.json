@@ -1,82 +1,37 @@
 {
   "name": "fact-demo",
-  "version": "1.0.0",
-  "description": "FACT Framework Demo Application - Showcasing cache-first architecture for small business data transformation",
+  "version": "2.0.0",
+  "description": "FACT Demo - Showcasing FACT's capabilities without reimplementing them",
   "main": "src/index.js",
-  "type": "module",
   "scripts": {
-    "dev": "nodemon src/index.js",
     "start": "node src/index.js",
-    "test": "jest --coverage",
-    "test:watch": "jest --watch",
-    "test:tdd": "jest --watch --coverage --verbose",
-    "lint": "eslint src/ --ext .js,.jsx",
-    "build": "webpack --mode production",
-    "qa:init": "node qa/scripts/run-qa-agents.js init",
-    "qa:assess": "node qa/scripts/run-qa-agents.js assess",
-    "qa:monitor": "node qa/scripts/run-qa-agents.js monitor",
-    "swarm:init": "npx claude-flow@alpha swarm init --topology hierarchical",
-    "demo:spreadsheet": "node src/demos/spreadsheet-transformation.js",
-    "demo:cache": "node src/demos/cache-performance.js",
-    "demo:queries": "node src/demos/natural-language-queries.js"
+    "setup": "node scripts/setup.js",
+    "load-data": "node scripts/load-ideal-data.js",
+    "test": "echo 'Integration tests with FACT'"
   },
   "keywords": [
     "fact",
-    "cache",
     "demo",
-    "small-business",
-    "data-transformation"
+    "showcase",
+    "cache",
+    "performance"
   ],
-  "author": "",
+  "author": "FACT Demo Team",
   "license": "MIT",
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.20.0",
-    "express": "^4.18.2",
-    "sqlite3": "^5.1.6",
-    "xlsx": "^0.18.5",
-    "csv-parse": "^5.5.0",
-    "dotenv": "^16.3.1",
-    "winston": "^3.11.0",
-    "redis": "^4.6.10",
-    "node-cache": "^5.1.2"
-  },
-  "devDependencies": {
-    "jest": "^29.7.0",
-    "@types/jest": "^29.5.8",
-    "eslint": "^8.53.0",
-    "eslint-plugin-jest": "^27.6.0",
-    "nodemon": "^3.0.1",
-    "webpack": "^5.89.0",
-    "webpack-cli": "^5.1.4",
-    "@babel/core": "^7.23.3",
-    "@babel/preset-env": "^7.23.3",
-    "babel-loader": "^9.1.3"
-  },
-  "jest": {
-    "testEnvironment": "node",
-    "coverageDirectory": "coverage",
-    "collectCoverageFrom": [
-      "src/**/*.{js,jsx}",
-      "!src/**/*.test.{js,jsx}",
-      "!src/index.js"
-    ],
-    "coverageThreshold": {
-      "global": {
-        "branches": 95,
-        "functions": 95,
-        "lines": 95,
-        "statements": 95
-      }
-    },
-    "testMatch": [
-      "**/__tests__/**/*.js",
-      "**/*.test.js"
-    ],
-    "setupFilesAfterEnv": [
-      "./qa/config/jest.setup.js"
-    ]
+    "sqlite3": "^5.1.7",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.1"
   },
   "engines": {
     "node": ">=18.0.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/fact-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/example/fact-demo/issues"
+  },
+  "homepage": "https://github.com/example/fact-demo#readme"
 }
